@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LiveOps Panel</title>
+  <link rel="icon" type="image/png" href="/icons/Logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" />
+  <link rel="stylesheet" href="/style.css?v=7" />
+</head>
+<body>
+  <!-- Login / register -->
+  <div id="login" class="login hidden">
+    <div class="card login-card auth-card">
+      <div class="brand brand-col"><span class="logo-wrap"><img src="/icons/Logo.png" alt="HUSTUDIO" onerror="this.parentNode.classList.add('nologo')" /></span><span>LiveOps Panel</span></div>
+      <div class="auth-tabs" id="authTabs">
+        <button type="button" data-mode="login" class="active">Sign in</button>
+        <button type="button" data-mode="register">Create account</button>
+      </div>
+      <p class="muted" id="authLead" style="margin:0">Sign in to manage your experience.</p>
+
+      <form id="loginForm" class="auth-form">
+        <input id="liUser" placeholder="Username" autocomplete="username" required />
+        <input type="password" id="liPw" placeholder="Password" autocomplete="current-password" required />
+        <button class="btn primary" type="submit">Sign in</button>
+      </form>
+
+      <form id="registerForm" class="auth-form hidden">
+        <input id="rgUser" placeholder="Username (letters, numbers, _)" minlength="3" maxlength="20" pattern="[A-Za-z0-9_]{3,20}" autocomplete="username" required />
+        <input type="password" id="rgPw" placeholder="Password (min. 8 characters)" minlength="8" autocomplete="new-password" required />
+        <input type="password" id="rgPw2" placeholder="Repeat password" minlength="8" autocomplete="new-password" required />
+        <input type="password" id="rgCode" class="hidden" placeholder="Setup code (ADMIN_PASSWORD from .env)" autocomplete="off" />
+        <button class="btn primary" type="submit">Create account</button>
+      </form>
+
+      <div class="auth-or"><span>or</span></div>
+      <a class="btn roblox" id="robloxBtn" href="/auth/roblox">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="2" transform="rotate(15 12 12)"/><rect x="10" y="10" width="4" height="4" transform="rotate(15 12 12)" fill="currentColor"/></svg>
+        <span>Continue with Roblox</span>
+      </a>
+      <p class="muted small hidden" id="robloxHint" style="margin:-4px 0 0"></p>
+      <p id="loginErr" class="err"></p>
+    </div>
+  </div>
+
+  <div id="app" class="app hidden">
+    <aside class="side">
+      <div class="brand"><span class="logo-wrap"><img src="/icons/Logo.png" alt="HUSTUDIO" onerror="this.parentNode.classList.add('nologo')" /></span><span>LiveOps Panel</span></div>
+      <div class="side-label"><span>Games</span><button class="add-game" id="addGameBtn" title="Add a game">＋</button></div>
+      <div class="game-list" id="gameList"></div>
+      <div class="spacer"></div>
+      <button class="btn ghost small groups-btn" id="groupsBtn">Groups <span class="count hidden" id="inviteCount"></span></button>
+      <div class="me" id="me">
+        <span class="av" id="meAv"></span>
+        <div class="grow"><div class="n" id="meName"></div><div class="st" id="meSub"></div></div>
+      </div>
+      <button class="btn ghost small hidden" id="linkRoblox">Link Roblox account</button>
+      <button class="btn ghost small" id="logout">Log out</button>
+    </aside>
+
+    <main>
+      <div id="keyBanner" class="key-banner hidden" role="alert"></div>
+      <header class="top" id="topHeader"></header>
+      <nav id="nav" class="tabs">
+        <a data-tab="overview" class="active">Overview</a>
+        <a data-tab="analytics">Analytics</a>
+        <a data-tab="countdown">Countdown</a>
+        <a data-tab="events">Events</a>
+        <a data-tab="gamepage">Game page</a>
+        <a data-tab="sale">Sale</a>
+        <a data-tab="gifts">Gifts</a>
+        <a data-tab="playerdata">Player data</a>
+        <a data-tab="servers">Servers</a>
+        <a data-tab="settings">Settings</a>
+        <a data-tab="log">Activity log</a>
+      </nav>
+
+      <!-- Overview -->
+      <section data-panel="overview">
+        <div class="grid3" id="ovCards"></div>
+        <div class="card"><h3>Recent activity</h3><div id="ovLog"></div></div>
+      </section>
+
+      <!-- Analytics -->
+      <section data-panel="analytics" class="hidden">
+        <div class="row between">
+          <p class="lead" style="margin:0">Player activity of your experience. The server records the public stats every 5 minutes, so history builds up from when the panel first ran.</p>
+          <div class="seg" id="anRanges">
+            <button class="chip on" data-r="24h">24 hours</button>
+            <button class="chip" data-r="7d">7 days</button>
+            <button class="chip" data-r="30d">30 days</button>
+          </div>
+        </div>
+        <div class="grid3" id="anCards" style="margin-top:16px"></div>
+        <div class="card"><h3>Players online</h3><div class="chart-wrap"><canvas id="anCcu"></canvas></div></div>
+        <div class="two">
+          <div class="card"><h3>New visits</h3><div class="chart-wrap"><canvas id="anVisits"></canvas></div></div>
+          <div class="card"><h3>Favorites</h3><div class="chart-wrap"><canvas id="anFavs"></canvas></div></div>
+        </div>
+        <p class="muted small" id="anNote"></p>
+      </section>
+
+      <!-- Countdown -->
+      <section data-panel="countdown" class="hidden">
+        <div class="cd-layout">
+          <div>
+            <div class="row between" style="margin:0"><h2 class="h2">Steps</h2><span class="muted small" id="cdNote"></span></div>
+            <div id="cdSteps" class="steps"></div>
+            <details class="card setup" id="cdSetup">
+              <summary>Setup</summary>
+              <div class="inner">
+                <label>Update time <input type="datetime-local" id="cdTarget" /></label>
+                <label>Title on icon (optional) <input id="cdTitle" maxlength="24" placeholder="e.g. WORLD 3" /></label>
+                <div class="row prev-row">
+                  <label>Preview label <input id="cdPrevLabel" value="12 HOURS" placeholder="e.g. 12 HOURS" /></label>
+                  <button type="button" class="btn ghost" id="cdPrevBtn">Refresh preview</button>
+                </div>
+                <div class="txt-style" id="cdStyle">
+                  <div class="ts-head"><span>Text style</span><button type="button" class="btn link small" id="cdStyleReset">Reset to default</button></div>
+                  <div class="ts-grid">
+                    <div class="ts-part" data-part="title">
+                      <div class="ts-name"><span class="ts-name-l"><label class="switch" title="Show the title on the icon"><input type="checkbox" data-f="enabled" /><i></i></label>Title</span><span class="ts-sample" data-sample>UPDATE</span></div>
+                      <div class="ts-body">
+                      <div class="ts-color"><span>Text color</span><input type="hidden" data-f="color" /><button type="button" class="cp-swatch" data-swatch="color" aria-label="Pick text color"><i></i><span></span></button></div>
+                      <label class="check ts-toggle"><input type="checkbox" data-f="stroke" /> Outline (UIStroke)</label>
+                      <div class="ts-stroke">
+                        <div class="ts-color"><span>Outline color</span><input type="hidden" data-f="strokeColor" /><button type="button" class="cp-swatch" data-swatch="strokeColor" aria-label="Pick outline color"><i></i><span></span></button></div>
+                        <label>Outline size <b data-out></b><input type="range" data-f="strokeWidth" min="1" max="20" /></label>
+                      </div>
+                      </div>
+                    </div>
+                    <div class="ts-part" data-part="label">
+                      <div class="ts-name">Time <span class="ts-sample" data-sample>12 HOURS</span></div>
+                      <div class="ts-color"><span>Text color</span><input type="hidden" data-f="color" /><button type="button" class="cp-swatch" data-swatch="color" aria-label="Pick text color"><i></i><span></span></button></div>
+                      <label class="check ts-toggle"><input type="checkbox" data-f="stroke" /> Outline (UIStroke)</label>
+                      <div class="ts-stroke">
+                        <div class="ts-color"><span>Outline color</span><input type="hidden" data-f="strokeColor" /><button type="button" class="cp-swatch" data-swatch="strokeColor" aria-label="Pick outline color"><i></i><span></span></button></div>
+                        <label>Outline size <b data-out></b><input type="range" data-f="strokeWidth" min="1" max="30" /></label>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <label>Steps (minutes before update, comma separated)
+                  <input id="cdOffsets" placeholder="1440,720,360,180,60,45,30,15,0" /></label>
+                <label>Restore original icon after (minutes, 0 = never) <input type="number" id="cdRestore" min="0" /></label>
+                <label class="check"><input type="checkbox" id="cdUpload" /> Upload as game icon <span class="tag warn">needs ROBLOX_COOKIE</span></label>
+                <label class="check"><input type="checkbox" id="cdBroadcast" /> Show countdown inside the game (bridge script)</label>
+                <label>Base image (your normal icon, 512×512)
+                  <input type="file" id="cdBase" accept="image/png,image/jpeg,image/webp" /></label>
+                <div class="row">
+                  <button class="btn primary" id="cdArm">Arm countdown</button>
+                  <button class="btn ghost" id="cdDisarm">Disable</button>
+                </div>
+              </div>
+            </details>
+          </div>
+          <aside class="cd-side">
+            <div class="muted small" style="font-weight:600">How players see it</div>
+            <img id="cdPreview" class="cd-preview" alt="preview" />
+            <div class="cd-name" id="cdName"></div>
+            <div class="cd-stats" id="cdStats"></div>
+            <div class="muted" style="margin-top:22px;font-weight:600">Update in</div>
+            <div class="clock" id="cdClock">--:--:--</div>
+            <div class="muted" id="cdWhen"></div>
+            <div class="bar"><i id="cdBar"></i></div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Events -->
+      <section data-panel="events" class="hidden">
+        <p class="lead">Roblox events show on your game page and in players' calendars. Make one for every update so players get reminded.</p>
+        <div class="two">
+          <div class="card">
+            <h3>New event</h3>
+            <label>Title <input id="evTitle" maxlength="50" placeholder="WORLD 3 UPDATE" /></label>
+            <label>Subtitle * <input id="evSub" maxlength="50" required /></label>
+            <label>Description <textarea id="evDesc" rows="4"></textarea></label>
+            <label>Thumbnail (optional, 16:9 – cropped to 1920×1080) <input type="file" id="evThumb" accept="image/png,image/jpeg,image/webp" /></label>
+            <img id="evThumbPrev" class="hidden" alt="thumbnail preview" style="width:100%;max-width:360px;aspect-ratio:16/9;object-fit:cover;border-radius:12px;border:1px solid var(--line)" />
+            <div class="row">
+              <label>Start <input type="datetime-local" id="evStart" /></label>
+              <label>End <input type="datetime-local" id="evEnd" /></label>
+            </div>
+            <button class="btn primary" id="evCreate">Create event</button>
+          </div>
+          <div class="card"><h3>Upcoming events</h3><div id="evList" class="list"></div></div>
+        </div>
+      </section>
+
+      <!-- Game page -->
+      <section data-panel="gamepage" class="hidden">
+        <div class="row between" style="margin-top:0"><p class="lead" style="margin:0">Your game page as players see it on Roblox, and what to fix before an update.</p>
+          <button class="btn link" id="gpCheck">Check again</button></div>
+        <div class="gp-layout">
+          <div>
+            <div class="gp-card" id="gpPreview"></div>
+            <div class="card">
+              <h3>Edit</h3>
+              <label>Name <input id="gpName" maxlength="50" /></label>
+              <label>Description <textarea id="gpDesc" rows="9" maxlength="1000"></textarea></label>
+              <div class="row"><button class="btn primary" id="gpSave">Save</button><span class="muted small" id="gpCount"></span></div>
+            </div>
+          </div>
+          <div class="checks" id="gpChecks"></div>
+        </div>
+      </section>
+
+      <!-- Sale -->
+      <section data-panel="sale" class="hidden">
+        <p class="lead">Drop developer product prices for a while. When the sale ends, every price goes back to what it was when the sale started.</p>
+        <div class="sale-layout">
+          <div>
+            <div class="sec-head"><h2>Items</h2><button class="btn link" id="slAll">Pick all</button></div>
+            <div id="slProducts" class="products"></div>
+            <div class="sec-head" style="margin-top:26px"><h2>Discount</h2></div>
+            <div class="row" style="margin-top:0;align-items:center">
+              <div class="seg" id="slChips"></div>
+              <input type="number" id="slDiscount" min="1" max="99" value="50" placeholder="Other %" style="width:130px" />
+            </div>
+            <div class="sec-head" style="margin-top:26px"><h2 id="slWhen">When</h2></div>
+            <div class="row">
+              <label>Starts <input type="datetime-local" id="slStart" /></label>
+              <label>Ends <input type="datetime-local" id="slEnd" /></label>
+            </div>
+            <div class="row" style="margin-top:0">
+              <button class="btn ghost small" id="slNow1h">Now → +1 h</button>
+              <button class="btn ghost small" id="slNow24">Now → +24 h</button>
+            </div>
+            <div class="sale-foot"><span class="hint warn" id="slHint">Pick the items that go on sale.</span><button class="btn primary" id="slPlan">Plan sale</button></div>
+          </div>
+          <div><div class="sec-head"><h2>Sales</h2></div><div id="slList" class="list"></div></div>
+        </div>
+      </section>
+
+      <!-- Gifts -->
+      <section data-panel="gifts" class="hidden">
+        <p class="lead">Give a player something through the game. It arrives right away if they're online, otherwise the next time they join.</p>
+        <div class="two">
+          <div class="card">
+            <h3>Player</h3>
+            <div class="row"><input id="gfQuery" placeholder="Username or user ID" /><button class="btn ghost" id="gfLookup">Look up</button></div>
+            <div id="gfPlayer" class="player"></div>
+            <h3>Gift</h3>
+            <div class="chips" id="gfTypes"></div>
+            <div class="row">
+              <label>Item <select id="gfItem"></select></label>
+              <label>Tier <select id="gfTier"></select></label>
+              <label>Amount <input type="number" id="gfAmount" min="1" value="1" class="narrow" /></label>
+            </div>
+            <label>Note (shown to the player) <input id="gfNote" maxlength="120" placeholder="Thanks for playing!" /></label>
+            <button class="btn primary" id="gfSend">Send gift</button>
+          </div>
+          <div class="card"><h3>Sent gifts</h3><div id="gfList" class="list"></div></div>
+        </div>
+      </section>
+
+      <!-- Player data -->
+      <section data-panel="playerdata" class="hidden">
+        <p class="lead">Read and edit a player's saved data (DataStore). If the player is online they are kicked right away, the game saves their data, and then your edit is written – so the two versions never mix. Offline players get the edit within ~15 seconds.</p>
+        <div class="two">
+          <div class="card">
+            <div class="row"><input id="pdQuery" placeholder="Username or user ID" /><button class="btn ghost" id="pdLookup">Load</button></div>
+            <div id="pdPlayer" class="player"></div>
+            <p class="muted small" id="pdMeta"></p>
+            <div id="pdFind" class="pd-find hidden"></div>
+            <div id="pdPending" class="pd-pending hidden"></div>
+            <textarea id="pdJson" rows="20" class="mono" spellcheck="false" disabled placeholder="Load a player first"></textarea>
+            <div class="row"><button class="btn primary" id="pdSave" disabled>Save</button><button class="btn ghost" id="pdFormat">Format JSON</button></div>
+          </div>
+          <div class="card">
+            <h3>History</h3>
+            <p class="muted small" style="margin-top:0">Roblox keeps every saved version for 30 days. Load an old version into the editor, check it, then Save to restore it.</p>
+            <div id="pdRevs" class="list"><p class="muted">Load a player first.</p></div>
+            <button class="btn ghost small hidden" id="pdMoreRevs" style="margin-top:10px">Older versions</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Servers -->
+      <section data-panel="servers" class="hidden">
+        <div class="two">
+          <div class="card">
+            <h3>Announcement</h3>
+            <p class="muted small">Shows a message in every running server.</p>
+            <textarea id="svText" rows="3" maxlength="300" placeholder="Update in 10 minutes!"></textarea>
+            <button class="btn primary" id="svAnnounce">Send to all servers</button>
+          </div>
+          <div class="card">
+            <h3>Restart servers</h3>
+            <p class="muted small">Moves players to fresh servers (e.g. after publishing an update).</p>
+            <label class="check"><input type="checkbox" id="svAll" /> Also restart servers already on the newest version</label>
+            <label>Bleed-off minutes (0 = shut down immediately) <input type="number" id="svBleed" min="0" max="60" value="0" class="narrow" /></label>
+            <button class="btn danger" id="svRestart">Restart servers</button>
+            <h3 style="margin-top:18px">Live state</h3>
+            <p class="muted small">Re-send active sales / countdown to all servers.</p>
+            <button class="btn ghost" id="svPush">Push state now</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Settings -->
+      <section data-panel="settings" class="hidden">
+        <div class="card">
+          <h3>Player data</h3>
+          <div class="row">
+            <label>DataStore name <input id="stStore" /></label>
+            <label>Key template <input id="stKey" placeholder="Player_{userId}" /></label>
+          </div>
+          <h3>Gift catalog (JSON: type → list of items)</h3>
+          <textarea id="stCatalog" rows="10" class="mono" spellcheck="false"></textarea>
+          <label>Tiers (comma separated) <input id="stTiers" /></label>
+          <button class="btn primary" id="stSave">Save settings</button>
+        </div>
+        <div class="card">
+          <h3>Connection</h3>
+          <div id="stConn" class="muted small"></div>
+          <p class="muted hidden" id="connShared" style="margin:12px 0 0"></p>
+          <div id="connFields">
+          <label>API key for this game <input type="password" id="cnKey" autocomplete="off" placeholder="Leave empty to keep the current key" /></label>
+          <label>ROBLOSECURITY cookie (only for the icon countdown) <input type="password" id="cnCookie" autocomplete="off" placeholder="Leave empty to keep the current cookie" /></label>
+          <label class="check"><input type="checkbox" id="cnClearKey" /> Remove the key saved for this game<span class="admin-only"> (use the server default)</span></label>
+          <div class="row"><button class="btn primary" id="cnSave">Save connection</button><button class="btn danger" id="cnRemove">Remove this game</button></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Log -->
+      <section data-panel="log" class="hidden">
+        <div class="card"><div id="logList"></div></div>
+      </section>
+    </main>
+  </div>
+
+
+  <!-- Add game -->
+  <div id="addGameModal" class="modal hidden">
+    <form id="addGameForm" class="modal-card">
+      <h2 class="h2" id="agTitle">Add a game</h2>
+      <p class="muted" id="agLead" style="margin:6px 0 4px">Paste the link of the game from Roblox, or its Place ID. The name and icon are filled in automatically.</p>
+      <label>Game link or Place ID <input id="agGame" placeholder="https://www.roblox.com/games/1234567890/My-Game" required autocomplete="off" /></label>
+      <label>API key for this game <input type="password" id="agKey" autocomplete="off" placeholder="Creator Hub → Open Cloud → API Keys" /></label>
+      <p class="muted small" style="margin:-4px 0 0">Every game needs a key that has this experience selected. <span class="admin-only">Leave it empty to use the key from the server's <code>.env</code>.</span></p>
+      <details class="adv"><summary>Advanced</summary>
+        <label>Universe ID <input id="agUniverse" placeholder="Only if the link does not work" autocomplete="off" /></label>
+        <label>Place ID <input id="agPlace" placeholder="Only if it is not detected" autocomplete="off" /></label>
+        <label>ROBLOSECURITY cookie (only for the icon countdown) <input type="password" id="agCookie" autocomplete="off" /></label>
+      </details>
+      <p class="err" id="agErr"></p>
+      <div class="row" style="justify-content:flex-end;margin-bottom:0"><button type="button" class="btn ghost hidden" id="agInvites">Group invitations</button><button type="button" class="btn ghost" id="agCancel">Cancel</button><button class="btn primary" type="submit" id="agSubmit">Add game</button></div>
+    </form>
+  </div>
+
+  <!-- Groups -->
+  <div id="groupsModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="grTitle">
+    <div class="modal-card wide">
+      <div class="row between" style="margin:0 0 6px"><h2 class="h2" id="grTitle">Groups</h2><button type="button" class="btn ghost small" id="grClose">Close</button></div>
+      <p class="muted small" style="margin:0 0 16px">Share your games with people you trust. Members can use a shared game in the panel; only you can see or change its API key.</p>
+      <div id="grInvites"></div>
+      <div id="grList"></div>
+      <form id="grCreate" class="row" style="margin:16px 0 0"><label style="margin:0">New group<input id="grName" placeholder="e.g. Dev team" maxlength="40" autocomplete="off" required /></label><button class="btn primary" type="submit">Create group</button></form>
+      <p class="err" id="grErr"></p>
+    </div>
+  </div>
+
+  <!-- Confirm dialog (reusable) -->
+  <div id="confirmModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="cfTitle">
+    <div class="modal-card cf-card">
+      <div class="cf-icon" id="cfIcon">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6M14 11v6"/></svg>
+      </div>
+      <h2 class="h2" id="cfTitle">Are you sure?</h2>
+      <p class="muted cf-lead" id="cfLead"></p>
+      <div class="cf-game hidden" id="cfGame"></div>
+      <ul class="cf-list" id="cfList"></ul>
+      <p class="err" id="cfErr"></p>
+      <div class="row cf-actions"><button type="button" class="btn ghost" id="cfCancel">Cancel</button><button type="button" class="btn danger" id="cfOk">Confirm</button></div>
+    </div>
+  </div>
+
+  <!-- Custom color picker (popover) -->
+  <div id="colorPop" class="cp hidden" role="dialog" aria-label="Pick a color">
+    <div class="cp-sv" id="cpSv"><i class="cp-sv-thumb" id="cpSvThumb"></i></div>
+    <div class="cp-row">
+      <button type="button" class="cp-eye" id="cpEye" title="Pick a color from the screen"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m2 22 1-1h3l9-9"/><path d="M3 21v-3l9-9"/><path d="m15 6 3.4-3.4a2.1 2.1 0 1 1 3 3L18 9l.4.4a2.1 2.1 0 1 1-3 3l-3.8-3.8a2.1 2.1 0 1 1 3-3l.4.4Z"/></svg></button>
+      <div class="cp-hue" id="cpHue"><i id="cpHueThumb"></i></div>
+    </div>
+    <div class="cp-row">
+      <span class="cp-now" id="cpNow"></span>
+      <div class="cp-hex"><span>#</span><input id="cpHex" maxlength="6" spellcheck="false" autocomplete="off" /></div>
+    </div>
+    <div class="cp-presets" id="cpPresets"></div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="/datepicker.js?v=1"></script>
+  <script src="/app.js?v=9"></script>
+</body>
+</html>

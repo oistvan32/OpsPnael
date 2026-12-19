@@ -1,0 +1,2504 @@
+{
+  "games": [
+    {
+      "settings": {
+        "playerDataStore": "PvPData_v10",
+        "playerKeyTemplate": "Player_{userId}",
+        "giftCatalog": {
+          "Currency": [
+            "Shards",
+            "Spins",
+            "Xp",
+            "BattlePassXp"
+          ],
+          "Fist": [
+            "CandyCane",
+            "LoveChainsaw",
+            "HalloweenLlama"
+          ],
+          "Pistol": [
+            "LimeGlock",
+            "ExperimentGlock",
+            "HalloweenShotgun"
+          ],
+          "Carbine": [
+            "GreenMagentaGlock",
+            "BlackAk47",
+            "HalloweenAkm",
+            "AssaultScar"
+          ],
+          "LootBox": [
+            "LootBox_1",
+            "LootBox_2",
+            "LootBox_3",
+            "HalloweenBox"
+          ],
+          "Wings": [
+            "HalloweenWings",
+            "DeveloperWings"
+          ],
+          "Special": [
+            "PremiumBattlepass"
+          ]
+        },
+        "giftTiers": [
+          "Common",
+          "Rare",
+          "Epic",
+          "Legendary",
+          "Exotic",
+          "Icon",
+          "LootBox"
+        ]
+      },
+      "sales": [
+        {
+          "id": "735fc632640f",
+          "productIds": [
+            "3722202285"
+          ],
+          "discount": 50,
+          "startAt": "2026-10-25T13:23:00.000Z",
+          "endAt": "2026-10-25T14:23:00.000Z",
+          "note": "",
+          "status": "cancelled",
+          "createdAt": "2026-10-25T12:24:00.886Z"
+        },
+        {
+          "id": "8e52b13ef059",
+          "productIds": [
+            "3722202285"
+          ],
+          "discount": 50,
+          "startAt": "2026-10-25T16:09:00.000Z",
+          "endAt": "2026-10-25T17:09:00.000Z",
+          "note": "",
+          "status": "cancelled",
+          "createdAt": "2026-10-25T15:10:03.915Z"
+        }
+      ],
+      "countdown": {
+        "enabled": false,
+        "targetAt": "2026-10-26T11:09:00.000Z",
+        "offsetsMinutes": [
+          1440,
+          720,
+          360,
+          180,
+          60,
+          45,
+          30,
+          15,
+          0
+        ],
+        "restoreAfterMinutes": 60,
+        "uploadIcon": false,
+        "broadcastInGame": true,
+        "title": "UPDATE",
+        "steps": [
+          {
+            "kind": "icon",
+            "minutes": 720,
+            "label": "12 HOURS",
+            "at": "2026-10-25T23:09:00.000Z",
+            "status": "skipped"
+          },
+          {
+            "kind": "icon",
+            "minutes": 360,
+            "label": "6 HOURS",
+            "at": "2026-10-26T05:09:00.000Z",
+            "status": "skipped"
+          },
+          {
+            "kind": "icon",
+            "minutes": 180,
+            "label": "3 HOURS",
+            "at": "2026-10-26T08:09:00.000Z",
+            "status": "skipped"
+          },
+          {
+            "kind": "icon",
+            "minutes": 60,
+            "label": "1 HOUR",
+            "at": "2026-10-26T10:09:00.000Z",
+            "status": "skipped"
+          },
+          {
+            "kind": "icon",
+            "minutes": 45,
+            "label": "45 MINS",
+            "at": "2026-10-26T10:24:00.000Z",
+            "status": "skipped"
+          },
+          {
+            "kind": "icon",
+            "minutes": 30,
+            "label": "30 MINS",
+            "at": "2026-10-26T10:39:00.000Z",
+            "status": "skipped"
+          },
+          {
+            "kind": "icon",
+            "minutes": 15,
+            "label": "15 MINS",
+            "at": "2026-10-26T10:54:00.000Z",
+            "status": "skipped"
+          },
+          {
+            "kind": "icon",
+            "minutes": 0,
+            "label": "NOW!",
+            "at": "2026-10-26T11:09:00.000Z",
+            "status": "done",
+            "doneAt": "2026-10-28T09:56:53.206Z"
+          },
+          {
+            "kind": "restore",
+            "label": "Restore original icon",
+            "at": "2026-10-26T12:09:00.000Z",
+            "status": "done"
+          }
+        ],
+        "style": {
+          "title": {
+            "enabled": false,
+            "color": "#04ff00",
+            "stroke": false,
+            "strokeColor": "#000000",
+            "strokeWidth": 1
+          },
+          "label": {
+            "color": "#ffffff",
+            "stroke": false,
+            "strokeColor": "#000000",
+            "strokeWidth": 5
+          }
+        }
+      },
+      "gifts": [
+        {
+          "id": "41ca04a829c3",
+          "userId": "7658053947",
+          "username": "CantuRegina7",
+          "type": "Wings",
+          "item": "DeveloperWings",
+          "tier": "Common",
+          "amount": 1,
+          "note": "",
+          "sentAt": "2026-10-25T19:47:27.625Z",
+          "status": "delivered",
+          "error": null
+        },
+        {
+          "id": "f904534b5af9",
+          "userId": "7658053947",
+          "username": "CantuRegina7",
+          "type": "Carbine",
+          "item": "HalloweenAkm",
+          "tier": "Common",
+          "amount": 3,
+          "note": "",
+          "sentAt": "2026-10-25T19:46:56.901Z",
+          "status": "delivered",
+          "error": null
+        },
+        {
+          "id": "a4588d3fcaf7",
+          "userId": "7658053947",
+          "username": "CantuRegina7",
+          "type": "LootBox",
+          "item": "HalloweenBox",
+          "tier": "LootBox",
+          "amount": 3,
+          "note": "",
+          "sentAt": "2026-10-25T19:46:44.097Z",
+          "status": "delivered",
+          "error": null
+        },
+        {
+          "id": "d1ad98a518d7",
+          "userId": "7658053947",
+          "username": "CantuRegina7",
+          "type": "LootBox",
+          "item": "HalloweenBox",
+          "tier": "LootBox",
+          "amount": 1,
+          "note": "",
+          "sentAt": "2026-10-25T15:10:26.928Z",
+          "status": "delivered",
+          "error": null
+        },
+        {
+          "id": "6569e35d3512",
+          "userId": "7658053947",
+          "username": "CantuRegina7",
+          "type": "LootBox",
+          "item": "HalloweenBox",
+          "tier": "Common",
+          "amount": 55,
+          "note": "",
+          "sentAt": "2026-10-25T10:56:27.793Z",
+          "status": "delivered",
+          "error": null
+        },
+        {
+          "id": "92bb8f5b1244",
+          "userId": "7658053947",
+          "username": "CantuRegina7",
+          "type": "LootBox",
+          "item": "HalloweenBox",
+          "tier": "Common",
+          "amount": 55,
+          "note": "",
+          "sentAt": "2026-10-25T10:56:19.349Z",
+          "status": "delivered",
+          "error": null
+        },
+        {
+          "id": "3106d82f42ab",
+          "userId": "7658053947",
+          "username": "CantuRegina7",
+          "type": "Fist",
+          "item": "CandyCane",
+          "tier": "Common",
+          "amount": 1000000,
+          "note": "",
+          "sentAt": "2026-10-25T10:56:01.898Z",
+          "status": "delivered",
+          "error": null
+        },
+        {
+          "id": "74705600662d",
+          "userId": "7658053947",
+          "username": "CantuRegina7",
+          "type": "Currency",
+          "item": "Shards",
+          "tier": "Common",
+          "amount": 1000000,
+          "note": "",
+          "sentAt": "2026-10-25T10:55:53.283Z",
+          "status": "delivered",
+          "error": null
+        },
+        {
+          "id": "8dc97ccac067",
+          "userId": "7658053947",
+          "username": "CantuRegina7",
+          "type": "LootBox",
+          "item": "HalloweenBox",
+          "tier": "LootBox",
+          "amount": 1,
+          "note": "",
+          "sentAt": "2026-10-25T10:55:40.613Z",
+          "status": "delivered",
+          "error": null
+        },
+        {
+          "id": "09ed28c7c15b",
+          "userId": "7658053947",
+          "username": "CantuRegina7",
+          "type": "LootBox",
+          "item": "HalloweenBox",
+          "tier": "LootBox",
+          "amount": 1,
+          "note": "",
+          "sentAt": "2026-10-25T10:55:32.513Z",
+          "status": "delivered",
+          "error": null
+        },
+        {
+          "id": "f645db909aa5",
+          "userId": "7658053947",
+          "username": "CantuRegina7",
+          "type": "LootBox",
+          "item": "HalloweenBox",
+          "tier": "LootBox",
+          "amount": 1,
+          "note": "",
+          "sentAt": "2026-10-25T10:55:17.355Z",
+          "status": "delivered",
+          "error": null
+        },
+        {
+          "id": "0ddf3db1150a",
+          "userId": "7658053947",
+          "username": "CantuRegina7",
+          "type": "LootBox",
+          "item": "LootBox_1",
+          "tier": "LootBox",
+          "amount": 1,
+          "note": "",
+          "sentAt": "2026-10-25T10:55:14.680Z",
+          "status": "delivered",
+          "error": null
+        },
+        {
+          "id": "d400d63536d0",
+          "userId": "7658053947",
+          "username": "CantuRegina7",
+          "type": "LootBox",
+          "item": "HalloweenBox",
+          "tier": "LootBox",
+          "amount": 1,
+          "note": "",
+          "sentAt": "2026-10-25T10:51:24.343Z",
+          "status": "delivered",
+          "error": null
+        },
+        {
+          "id": "4b4b745d8100",
+          "userId": "7658053947",
+          "username": "CantuRegina7",
+          "type": "Currency",
+          "item": "Spins",
+          "tier": "Common",
+          "amount": 1,
+          "note": "",
+          "sentAt": "2026-10-25T10:51:11.511Z",
+          "status": "delivered",
+          "error": null,
+          "attempts": 1
+        },
+        {
+          "id": "675117c4eb8c",
+          "userId": "7658053947",
+          "username": "CantuRegina7",
+          "type": "Fist",
+          "item": "CandyCane",
+          "tier": "Legendary",
+          "amount": 1,
+          "note": "",
+          "sentAt": "2026-10-25T10:50:30.883Z",
+          "status": "delivered",
+          "error": null,
+          "attempts": 1
+        },
+        {
+          "id": "68d41d5a4273",
+          "userId": "7658053947",
+          "username": "CantuRegina7",
+          "type": "LootBox",
+          "item": "HalloweenBox",
+          "tier": "LootBox",
+          "amount": 1,
+          "note": "",
+          "sentAt": "2026-10-25T10:44:54.402Z",
+          "status": "delivered",
+          "error": null,
+          "attempts": 2
+        },
+        {
+          "id": "f2d1a926fe4e",
+          "userId": "7658053947",
+          "username": "CantuRegina7",
+          "type": "Carbine",
+          "item": "HalloweenAkm",
+          "tier": "Exotic",
+          "amount": 1,
+          "note": "",
+          "sentAt": "2026-10-25T10:32:51.296Z",
+          "status": "delivered",
+          "error": null,
+          "attempts": 4
+        },
+        {
+          "id": "f9faca7649d5",
+          "userId": "7658053947",
+          "username": "CantuRegina7",
+          "type": "Carbine",
+          "item": "BlackAk47",
+          "tier": "Exotic",
+          "amount": 1,
+          "note": "",
+          "sentAt": "2026-10-25T10:25:12.846Z",
+          "status": "delivered",
+          "error": null,
+          "attempts": 4
+        },
+        {
+          "id": "c84aeb088271",
+          "userId": "7658053947",
+          "username": "CantuRegina7",
+          "type": "Carbine",
+          "item": "HalloweenAkm",
+          "tier": "Exotic",
+          "amount": 1,
+          "note": "",
+          "sentAt": "2026-10-25T10:03:34.329Z",
+          "status": "delivered",
+          "error": null,
+          "attempts": 4
+        }
+      ],
+      "analytics": {
+        "samples": [
+          {
+            "t": "2026-10-24T21:07:32.355Z",
+            "playing": 0,
+            "visits": 158,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T21:12:32.477Z",
+            "playing": 0,
+            "visits": 158,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T21:17:32.564Z",
+            "playing": 0,
+            "visits": 158,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T21:22:32.731Z",
+            "playing": 0,
+            "visits": 158,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T21:27:32.822Z",
+            "playing": 0,
+            "visits": 158,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T21:32:43.529Z",
+            "playing": 0,
+            "visits": 158,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T21:37:43.668Z",
+            "playing": 0,
+            "visits": 158,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T21:42:43.832Z",
+            "playing": 0,
+            "visits": 158,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T21:47:43.961Z",
+            "playing": 0,
+            "visits": 158,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T21:53:07.930Z",
+            "playing": 0,
+            "visits": 158,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T21:58:05.987Z",
+            "playing": 0,
+            "visits": 158,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T22:03:06.105Z",
+            "playing": 0,
+            "visits": 158,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T22:08:16.904Z",
+            "playing": 0,
+            "visits": 158,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T22:13:17.018Z",
+            "playing": 0,
+            "visits": 158,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T22:18:17.160Z",
+            "playing": 0,
+            "visits": 158,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T22:23:18.018Z",
+            "playing": 0,
+            "visits": 158,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T22:28:18.125Z",
+            "playing": 0,
+            "visits": 158,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T22:33:18.224Z",
+            "playing": 0,
+            "visits": 158,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T22:38:19.076Z",
+            "playing": 0,
+            "visits": 158,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T22:43:19.104Z",
+            "playing": 1,
+            "visits": 158,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T22:48:26.493Z",
+            "playing": 1,
+            "visits": 158,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T22:53:34.944Z",
+            "playing": 1,
+            "visits": 158,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T22:58:35.124Z",
+            "playing": 0,
+            "visits": 159,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T23:03:35.333Z",
+            "playing": 0,
+            "visits": 160,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T23:08:34.152Z",
+            "playing": 0,
+            "visits": 160,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T23:13:40.072Z",
+            "playing": 0,
+            "visits": 160,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T23:18:38.061Z",
+            "playing": 0,
+            "visits": 160,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T23:23:38.154Z",
+            "playing": 0,
+            "visits": 160,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T23:28:38.289Z",
+            "playing": 0,
+            "visits": 160,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T23:33:38.411Z",
+            "playing": 0,
+            "visits": 160,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T23:38:38.583Z",
+            "playing": 0,
+            "visits": 160,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T23:43:38.667Z",
+            "playing": 0,
+            "visits": 160,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T23:48:38.835Z",
+            "playing": 0,
+            "visits": 160,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T23:53:38.915Z",
+            "playing": 0,
+            "visits": 160,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-24T23:58:39.032Z",
+            "playing": 0,
+            "visits": 160,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T00:03:39.379Z",
+            "playing": 0,
+            "visits": 160,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T00:08:39.247Z",
+            "playing": 0,
+            "visits": 160,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T00:13:39.369Z",
+            "playing": 0,
+            "visits": 160,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T00:18:39.502Z",
+            "playing": 0,
+            "visits": 160,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T00:23:39.586Z",
+            "playing": 0,
+            "visits": 160,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T00:28:39.697Z",
+            "playing": 0,
+            "visits": 160,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T01:37:06.654Z",
+            "playing": 1,
+            "visits": 168,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T01:42:04.535Z",
+            "playing": 0,
+            "visits": 168,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T01:47:04.671Z",
+            "playing": 0,
+            "visits": 169,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T09:45:21.034Z",
+            "playing": 0,
+            "visits": 171,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T09:50:26.898Z",
+            "playing": 1,
+            "visits": 171,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T09:55:27.051Z",
+            "playing": 2,
+            "visits": 171,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T10:00:29.101Z",
+            "playing": 1,
+            "visits": 172,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T10:17:12.331Z",
+            "playing": 1,
+            "visits": 175,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T10:22:26.814Z",
+            "playing": 1,
+            "visits": 176,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T10:27:25.061Z",
+            "playing": 1,
+            "visits": 176,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T10:32:25.321Z",
+            "playing": 1,
+            "visits": 176,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T10:37:25.365Z",
+            "playing": 0,
+            "visits": 184,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T10:42:20.999Z",
+            "playing": 0,
+            "visits": 186,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T10:47:19.044Z",
+            "playing": 1,
+            "visits": 188,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T10:52:15.940Z",
+            "playing": 1,
+            "visits": 189,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T10:57:15.980Z",
+            "playing": 1,
+            "visits": 190,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T11:02:16.160Z",
+            "playing": 1,
+            "visits": 190,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T11:07:28.825Z",
+            "playing": 1,
+            "visits": 190,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T11:12:27.976Z",
+            "playing": 1,
+            "visits": 190,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T11:17:34.597Z",
+            "playing": 1,
+            "visits": 190,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T11:22:42.418Z",
+            "playing": 1,
+            "visits": 190,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T11:27:40.675Z",
+            "playing": 0,
+            "visits": 191,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T11:32:51.832Z",
+            "playing": 0,
+            "visits": 191,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T11:37:57.350Z",
+            "playing": 1,
+            "visits": 191,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T11:42:57.497Z",
+            "playing": 1,
+            "visits": 191,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T11:47:57.601Z",
+            "playing": 1,
+            "visits": 191,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T11:52:57.682Z",
+            "playing": 1,
+            "visits": 191,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T11:57:57.816Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T12:02:54.326Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T12:07:54.452Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T12:12:54.596Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T12:17:54.692Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T12:22:54.771Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T12:27:54.884Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T12:32:54.980Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T12:37:51.331Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T12:42:49.381Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T12:47:52.653Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T12:52:52.846Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T12:58:06.653Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T13:03:05.176Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T13:08:05.295Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T13:13:03.696Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T13:18:06.373Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T13:23:07.303Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T14:56:30.018Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T15:01:25.791Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T15:06:25.901Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T15:11:25.936Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T15:26:30.065Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T15:31:28.055Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T15:36:28.224Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T15:41:28.298Z",
+            "playing": 0,
+            "visits": 192,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T15:46:28.565Z",
+            "playing": 0,
+            "visits": 193,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T15:51:28.656Z",
+            "playing": 0,
+            "visits": 193,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T15:56:28.868Z",
+            "playing": 0,
+            "visits": 193,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T16:01:29.099Z",
+            "playing": 0,
+            "visits": 193,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T16:06:29.228Z",
+            "playing": 0,
+            "visits": 193,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T16:11:29.381Z",
+            "playing": 0,
+            "visits": 193,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T16:16:29.467Z",
+            "playing": 0,
+            "visits": 193,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T16:21:30.722Z",
+            "playing": 0,
+            "visits": 194,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T16:26:29.785Z",
+            "playing": 0,
+            "visits": 194,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T16:31:29.851Z",
+            "playing": 0,
+            "visits": 194,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T16:36:30.202Z",
+            "playing": 0,
+            "visits": 194,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T16:41:30.156Z",
+            "playing": 0,
+            "visits": 194,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T16:46:30.312Z",
+            "playing": 0,
+            "visits": 194,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T16:51:30.379Z",
+            "playing": 0,
+            "visits": 194,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T16:56:30.549Z",
+            "playing": 0,
+            "visits": 194,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T17:01:30.661Z",
+            "playing": 0,
+            "visits": 194,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T17:06:30.827Z",
+            "playing": 0,
+            "visits": 195,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T17:11:30.846Z",
+            "playing": 0,
+            "visits": 195,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T17:16:30.933Z",
+            "playing": 0,
+            "visits": 195,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T17:21:31.045Z",
+            "playing": 0,
+            "visits": 196,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T17:26:31.272Z",
+            "playing": 0,
+            "visits": 196,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T17:31:31.282Z",
+            "playing": 0,
+            "visits": 196,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T17:36:31.699Z",
+            "playing": 0,
+            "visits": 196,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T17:41:31.538Z",
+            "playing": 0,
+            "visits": 196,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T17:46:31.669Z",
+            "playing": 0,
+            "visits": 196,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T17:51:31.782Z",
+            "playing": 0,
+            "visits": 196,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T17:56:32.033Z",
+            "playing": 0,
+            "visits": 196,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T18:01:32.052Z",
+            "playing": 0,
+            "visits": 196,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-25T19:45:53.384Z",
+            "playing": 1,
+            "visits": 196,
+            "favorites": 5,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-10-28T09:57:02.925Z",
+            "playing": 0,
+            "visits": 235,
+            "favorites": 6,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-11-05T20:34:39.732Z",
+            "playing": 0,
+            "visits": 376,
+            "favorites": 7,
+            "likeRatio": 100
+          },
+          {
+            "t": "2026-11-28T14:13:28.126Z",
+            "playing": 0,
+            "visits": 589,
+            "favorites": 11,
+            "likeRatio": 60
+          },
+          {
+            "t": "2026-11-28T14:18:25.902Z",
+            "playing": 0,
+            "visits": 589,
+            "favorites": 11,
+            "likeRatio": 60
+          },
+          {
+            "t": "2026-11-28T14:23:25.967Z",
+            "playing": 0,
+            "visits": 589,
+            "favorites": 11,
+            "likeRatio": 60
+          },
+          {
+            "t": "2026-11-28T14:28:26.143Z",
+            "playing": 0,
+            "visits": 589,
+            "favorites": 11,
+            "likeRatio": 60
+          },
+          {
+            "t": "2026-11-28T14:33:26.303Z",
+            "playing": 0,
+            "visits": 589,
+            "favorites": 11,
+            "likeRatio": 60
+          },
+          {
+            "t": "2026-11-28T14:38:26.630Z",
+            "playing": 0,
+            "visits": 589,
+            "favorites": 11,
+            "likeRatio": 60
+          },
+          {
+            "t": "2026-11-28T14:43:26.763Z",
+            "playing": 0,
+            "visits": 589,
+            "favorites": 11,
+            "likeRatio": 60
+          },
+          {
+            "t": "2026-11-28T14:48:26.833Z",
+            "playing": 0,
+            "visits": 589,
+            "favorites": 11,
+            "likeRatio": 60
+          },
+          {
+            "t": "2026-11-28T14:53:27.006Z",
+            "playing": 0,
+            "visits": 589,
+            "favorites": 11,
+            "likeRatio": 60
+          },
+          {
+            "t": "2026-11-28T14:58:27.107Z",
+            "playing": 0,
+            "visits": 589,
+            "favorites": 11,
+            "likeRatio": 60
+          },
+          {
+            "t": "2026-11-28T15:03:27.203Z",
+            "playing": 0,
+            "visits": 589,
+            "favorites": 11,
+            "likeRatio": 60
+          },
+          {
+            "t": "2026-11-28T15:08:27.535Z",
+            "playing": 0,
+            "visits": 589,
+            "favorites": 11,
+            "likeRatio": 60
+          },
+          {
+            "t": "2026-11-28T15:13:27.552Z",
+            "playing": 0,
+            "visits": 589,
+            "favorites": 11,
+            "likeRatio": 60
+          },
+          {
+            "t": "2026-11-28T15:18:27.678Z",
+            "playing": 0,
+            "visits": 589,
+            "favorites": 11,
+            "likeRatio": 60
+          },
+          {
+            "t": "2026-11-28T15:23:27.837Z",
+            "playing": 0,
+            "visits": 589,
+            "favorites": 11,
+            "likeRatio": 60
+          },
+          {
+            "t": "2026-11-28T15:28:28.047Z",
+            "playing": 0,
+            "visits": 589,
+            "favorites": 11,
+            "likeRatio": 60
+          },
+          {
+            "t": "2026-11-28T15:33:28.071Z",
+            "playing": 0,
+            "visits": 589,
+            "favorites": 11,
+            "likeRatio": 60
+          },
+          {
+            "t": "2026-11-28T15:38:28.238Z",
+            "playing": 0,
+            "visits": 589,
+            "favorites": 11,
+            "likeRatio": 60
+          },
+          {
+            "t": "2026-11-28T15:43:28.306Z",
+            "playing": 0,
+            "visits": 589,
+            "favorites": 11,
+            "likeRatio": 60
+          },
+          {
+            "t": "2026-12-06T14:13:37.796Z",
+            "playing": 0,
+            "visits": 661,
+            "favorites": 12,
+            "likeRatio": 57
+          },
+          {
+            "t": "2026-12-06T17:04:53.730Z",
+            "playing": 0,
+            "visits": 661,
+            "favorites": 12,
+            "likeRatio": 57
+          },
+          {
+            "t": "2026-12-06T17:09:51.911Z",
+            "playing": 0,
+            "visits": 661,
+            "favorites": 12,
+            "likeRatio": 57
+          },
+          {
+            "t": "2026-12-06T17:14:51.735Z",
+            "playing": 0,
+            "visits": 661,
+            "favorites": 12,
+            "likeRatio": 57
+          },
+          {
+            "t": "2026-12-06T17:19:51.807Z",
+            "playing": 0,
+            "visits": 661,
+            "favorites": 12,
+            "likeRatio": 57
+          },
+          {
+            "t": "2026-12-06T17:24:51.949Z",
+            "playing": 0,
+            "visits": 661,
+            "favorites": 12,
+            "likeRatio": 57
+          },
+          {
+            "t": "2026-12-06T17:29:52.159Z",
+            "playing": 0,
+            "visits": 661,
+            "favorites": 12,
+            "likeRatio": 57
+          },
+          {
+            "t": "2026-12-06T17:34:52.236Z",
+            "playing": 0,
+            "visits": 661,
+            "favorites": 12,
+            "likeRatio": 57
+          },
+          {
+            "t": "2026-12-06T17:39:52.312Z",
+            "playing": 0,
+            "visits": 661,
+            "favorites": 12,
+            "likeRatio": 57
+          },
+          {
+            "t": "2026-12-06T17:44:52.408Z",
+            "playing": 0,
+            "visits": 661,
+            "favorites": 12,
+            "likeRatio": 57
+          },
+          {
+            "t": "2026-12-06T17:49:52.562Z",
+            "playing": 0,
+            "visits": 661,
+            "favorites": 12,
+            "likeRatio": 57
+          },
+          {
+            "t": "2026-12-06T17:54:52.660Z",
+            "playing": 0,
+            "visits": 661,
+            "favorites": 12,
+            "likeRatio": 57
+          },
+          {
+            "t": "2026-12-06T17:59:52.749Z",
+            "playing": 0,
+            "visits": 661,
+            "favorites": 12,
+            "likeRatio": 57
+          },
+          {
+            "t": "2026-12-06T18:04:52.861Z",
+            "playing": 0,
+            "visits": 661,
+            "favorites": 12,
+            "likeRatio": 57
+          },
+          {
+            "t": "2026-12-06T18:09:52.990Z",
+            "playing": 0,
+            "visits": 661,
+            "favorites": 12,
+            "likeRatio": 57
+          },
+          {
+            "t": "2026-12-06T18:14:53.094Z",
+            "playing": 0,
+            "visits": 661,
+            "favorites": 12,
+            "likeRatio": 57
+          },
+          {
+            "t": "2026-12-06T18:19:53.251Z",
+            "playing": 0,
+            "visits": 661,
+            "favorites": 12,
+            "likeRatio": 57
+          },
+          {
+            "t": "2026-12-07T17:03:18.355Z",
+            "playing": 0,
+            "visits": 663,
+            "favorites": 12,
+            "likeRatio": 57
+          },
+          {
+            "t": "2026-12-07T17:08:16.248Z",
+            "playing": 0,
+            "visits": 663,
+            "favorites": 12,
+            "likeRatio": 57
+          }
+        ]
+      },
+      "log": [
+        {
+          "at": "2026-10-28T09:57:02.427Z",
+          "kind": "countdown",
+          "message": "Countdown finished, original icon restored"
+        },
+        {
+          "at": "2026-10-28T09:56:53.201Z",
+          "kind": "countdown",
+          "message": "Step NOW! reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T19:48:58.861Z",
+          "kind": "countdown",
+          "message": "Countdown armed for 2026-10-26T11:09:00.000Z (9 steps)"
+        },
+        {
+          "at": "2026-10-25T19:48:53.061Z",
+          "kind": "countdown",
+          "message": "Countdown armed for 2026-10-26T11:09:00.000Z (2 steps)"
+        },
+        {
+          "at": "2026-10-25T19:48:41.543Z",
+          "kind": "countdown",
+          "message": "Countdown armed for 2026-10-26T11:09:00.000Z (3 steps)"
+        },
+        {
+          "at": "2026-10-25T19:48:27.591Z",
+          "kind": "countdown",
+          "message": "Countdown disabled"
+        },
+        {
+          "at": "2026-10-25T19:47:45.574Z",
+          "kind": "servers",
+          "message": "Announcement: hi , guys"
+        },
+        {
+          "at": "2026-10-25T19:47:28.196Z",
+          "kind": "gift",
+          "message": "Gift 1x Common DeveloperWings (Wings) → CantuRegina7"
+        },
+        {
+          "at": "2026-10-25T19:46:57.477Z",
+          "kind": "gift",
+          "message": "Gift 3x Common HalloweenAkm (Carbine) → CantuRegina7"
+        },
+        {
+          "at": "2026-10-25T19:46:44.620Z",
+          "kind": "gift",
+          "message": "Gift 3x LootBox HalloweenBox (LootBox) → CantuRegina7"
+        },
+        {
+          "at": "2026-10-25T17:58:07.507Z",
+          "kind": "countdown",
+          "message": "Step NOW! reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T17:57:57.958Z",
+          "kind": "countdown",
+          "message": "Countdown armed for 2026-10-26T11:09:00.000Z (9 steps)"
+        },
+        {
+          "at": "2026-10-25T17:57:55.726Z",
+          "kind": "countdown",
+          "message": "Countdown disabled"
+        },
+        {
+          "at": "2026-10-25T15:34:55.929Z",
+          "kind": "sale",
+          "message": "Sale 8e52b13ef059 cancelled"
+        },
+        {
+          "at": "2026-10-25T15:33:42.645Z",
+          "kind": "countdown",
+          "message": "Countdown finished, original icon restored"
+        },
+        {
+          "at": "2026-10-25T15:33:31.894Z",
+          "kind": "countdown",
+          "message": "Step NOW! reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T15:33:17.972Z",
+          "kind": "countdown",
+          "message": "Step 15 MINS reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T15:32:52.912Z",
+          "kind": "countdown",
+          "message": "Step 30 MINS reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T15:32:43.099Z",
+          "kind": "countdown",
+          "message": "Step 45 MINS reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T15:32:32.943Z",
+          "kind": "countdown",
+          "message": "Step 1 HOUR reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T15:32:23.148Z",
+          "kind": "countdown",
+          "message": "Step 3 HOURS reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T15:32:12.453Z",
+          "kind": "countdown",
+          "message": "Step 6 HOURS reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T15:31:53.573Z",
+          "kind": "countdown",
+          "message": "Step 12 HOURS reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T15:31:47.160Z",
+          "kind": "countdown",
+          "message": "Countdown armed for 2026-10-26T11:09:00.000Z (9 steps)"
+        },
+        {
+          "at": "2026-10-25T15:31:43.459Z",
+          "kind": "countdown",
+          "message": "Countdown disabled"
+        },
+        {
+          "at": "2026-10-25T15:10:27.529Z",
+          "kind": "gift",
+          "message": "Gift 1x LootBox HalloweenBox (LootBox) → CantuRegina7"
+        },
+        {
+          "at": "2026-10-25T15:10:03.918Z",
+          "kind": "sale",
+          "message": "Sale planned: -50% on 1 product(s), 2026-10-25T16:09:00.000Z → 2026-10-25T17:09:00.000Z"
+        },
+        {
+          "at": "2026-10-25T15:09:33.372Z",
+          "kind": "countdown",
+          "message": "Step 12 HOURS reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T15:09:27.768Z",
+          "kind": "countdown",
+          "message": "Countdown finished, original icon restored"
+        },
+        {
+          "at": "2026-10-25T15:09:16.218Z",
+          "kind": "countdown",
+          "message": "Step NOW! reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T15:09:07.016Z",
+          "kind": "countdown",
+          "message": "Step 15 MINS reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T15:08:59.334Z",
+          "kind": "countdown",
+          "message": "Step 30 MINS reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T15:08:52.581Z",
+          "kind": "countdown",
+          "message": "Step 45 MINS reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T15:08:45.619Z",
+          "kind": "countdown",
+          "message": "Step 1 HOUR reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T15:08:38.944Z",
+          "kind": "countdown",
+          "message": "Step 3 HOURS reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T15:08:33.480Z",
+          "kind": "countdown",
+          "message": "Step 6 HOURS reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T15:08:24.756Z",
+          "kind": "countdown",
+          "message": "Countdown armed for 2026-10-26T11:09:00.000Z (9 steps)"
+        },
+        {
+          "at": "2026-10-25T12:38:27.670Z",
+          "kind": "countdown",
+          "message": "Countdown disabled"
+        },
+        {
+          "at": "2026-10-25T12:38:17.801Z",
+          "kind": "countdown",
+          "message": "Step NOW! reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T12:38:08.097Z",
+          "kind": "countdown",
+          "message": "Step 15 MINS reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T12:38:04.076Z",
+          "kind": "countdown",
+          "message": "Countdown armed for 2026-10-26T11:09:00.000Z (9 steps)"
+        },
+        {
+          "at": "2026-10-25T12:37:57.665Z",
+          "kind": "countdown",
+          "message": "Countdown disabled"
+        },
+        {
+          "at": "2026-10-25T12:36:32.775Z",
+          "kind": "countdown",
+          "message": "Step NOW! reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T12:36:27.118Z",
+          "kind": "countdown",
+          "message": "Step 15 MINS reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T12:36:21.038Z",
+          "kind": "countdown",
+          "message": "Countdown armed for 2026-10-26T11:09:00.000Z (9 steps)"
+        },
+        {
+          "at": "2026-10-25T12:36:13.067Z",
+          "kind": "countdown",
+          "message": "Countdown disabled"
+        },
+        {
+          "at": "2026-10-25T12:36:03.357Z",
+          "kind": "countdown",
+          "message": "Step 15 MINS reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T12:35:51.402Z",
+          "kind": "countdown",
+          "message": "Step 1 HOUR reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T12:35:33.227Z",
+          "kind": "countdown",
+          "message": "Step NOW! reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T12:35:29.741Z",
+          "kind": "countdown",
+          "message": "Countdown armed for 2026-10-26T11:09:00.000Z (9 steps)"
+        },
+        {
+          "at": "2026-10-25T12:35:19.716Z",
+          "kind": "countdown",
+          "message": "Countdown disabled"
+        },
+        {
+          "at": "2026-10-25T12:28:20.238Z",
+          "kind": "countdown",
+          "message": "Step NOW! reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T12:28:16.826Z",
+          "kind": "countdown",
+          "message": "Countdown armed for 2026-10-26T11:09:00.000Z (9 steps)"
+        },
+        {
+          "at": "2026-10-25T12:25:48.477Z",
+          "kind": "countdown",
+          "message": "Countdown disabled"
+        },
+        {
+          "at": "2026-10-25T12:25:34.441Z",
+          "kind": "countdown",
+          "message": "Countdown armed for 2026-10-26T11:09:00.000Z (9 steps)"
+        },
+        {
+          "at": "2026-10-25T12:24:52.553Z",
+          "kind": "sale",
+          "message": "Sale 735fc632640f cancelled"
+        },
+        {
+          "at": "2026-10-25T12:24:00.889Z",
+          "kind": "sale",
+          "message": "Sale planned: -50% on 1 product(s), 2026-10-25T13:23:00.000Z → 2026-10-25T14:23:00.000Z"
+        },
+        {
+          "at": "2026-10-25T12:19:48.937Z",
+          "kind": "countdown",
+          "message": "Countdown disabled"
+        },
+        {
+          "at": "2026-10-25T12:19:36.775Z",
+          "kind": "countdown",
+          "message": "Step 30 MINS reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T11:59:35.867Z",
+          "kind": "countdown",
+          "message": "Step NOW! reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T11:58:57.435Z",
+          "kind": "countdown",
+          "message": "Countdown armed for 2026-10-26T11:09:00.000Z (9 steps)"
+        },
+        {
+          "at": "2026-10-25T11:58:47.329Z",
+          "kind": "countdown",
+          "message": "Countdown disabled"
+        },
+        {
+          "at": "2026-10-25T11:33:44.911Z",
+          "kind": "countdown",
+          "message": "Step NOW! reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T11:33:37.996Z",
+          "kind": "countdown",
+          "message": "Step 6 HOURS reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T11:33:34.387Z",
+          "kind": "countdown",
+          "message": "Step 12 HOURS reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T11:33:10.104Z",
+          "kind": "countdown",
+          "message": "Countdown armed for 2026-10-26T11:09:00.000Z (9 steps)"
+        },
+        {
+          "at": "2026-10-25T11:10:10.307Z",
+          "kind": "countdown",
+          "message": "Countdown disabled"
+        },
+        {
+          "at": "2026-10-25T11:09:51.792Z",
+          "kind": "countdown",
+          "message": "Step 24 HOURS reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T11:09:45.609Z",
+          "kind": "countdown",
+          "message": "Step 24 HOURS reached (icon upload disabled)"
+        },
+        {
+          "at": "2026-10-25T11:09:45.309Z",
+          "kind": "countdown",
+          "message": "Countdown armed for 2026-10-26T11:09:00.000Z (10 steps)"
+        },
+        {
+          "at": "2026-10-25T11:09:42.778Z",
+          "kind": "countdown",
+          "message": "Base icon image updated"
+        },
+        {
+          "at": "2026-10-25T10:58:37.760Z",
+          "kind": "servers",
+          "message": "Announcement: hi"
+        },
+        {
+          "at": "2026-10-25T10:56:28.324Z",
+          "kind": "gift",
+          "message": "Gift 55x Common HalloweenBox (LootBox) → CantuRegina7"
+        },
+        {
+          "at": "2026-10-25T10:56:19.949Z",
+          "kind": "gift",
+          "message": "Gift 55x Common HalloweenBox (LootBox) → CantuRegina7"
+        },
+        {
+          "at": "2026-10-25T10:56:02.476Z",
+          "kind": "gift",
+          "message": "Gift 1000000x Common CandyCane (Fist) → CantuRegina7"
+        },
+        {
+          "at": "2026-10-25T10:55:53.811Z",
+          "kind": "gift",
+          "message": "Gift 1000000x Common Shards (Currency) → CantuRegina7"
+        },
+        {
+          "at": "2026-10-25T10:55:41.165Z",
+          "kind": "gift",
+          "message": "Gift 1x LootBox HalloweenBox (LootBox) → CantuRegina7"
+        },
+        {
+          "at": "2026-10-25T10:55:33.045Z",
+          "kind": "gift",
+          "message": "Gift 1x LootBox HalloweenBox (LootBox) → CantuRegina7"
+        },
+        {
+          "at": "2026-10-25T10:55:17.894Z",
+          "kind": "gift",
+          "message": "Gift 1x LootBox HalloweenBox (LootBox) → CantuRegina7"
+        },
+        {
+          "at": "2026-10-25T10:55:15.203Z",
+          "kind": "gift",
+          "message": "Gift 1x LootBox LootBox_1 (LootBox) → CantuRegina7"
+        },
+        {
+          "at": "2026-10-25T10:51:24.954Z",
+          "kind": "gift",
+          "message": "Gift 1x LootBox HalloweenBox (LootBox) → CantuRegina7"
+        },
+        {
+          "at": "2026-10-25T10:51:12.093Z",
+          "kind": "gift",
+          "message": "Gift 1x Common Spins (Currency) → CantuRegina7"
+        },
+        {
+          "at": "2026-10-25T10:50:31.431Z",
+          "kind": "gift",
+          "message": "Gift 1x Legendary CandyCane (Fist) → CantuRegina7"
+        },
+        {
+          "at": "2026-10-25T10:50:00.797Z",
+          "kind": "settings",
+          "message": "Settings updated"
+        },
+        {
+          "at": "2026-10-25T10:44:54.977Z",
+          "kind": "gift",
+          "message": "Gift 1x LootBox HalloweenBox (LootBox) → CantuRegina7"
+        },
+        {
+          "at": "2026-10-25T10:43:35.410Z",
+          "kind": "playerdata",
+          "message": "Pityux44 saved data for PvPData_v10/Player_7658053947 (online → kick + write, offline → written in 15s)"
+        },
+        {
+          "at": "2026-10-25T10:34:10.498Z",
+          "kind": "playerdata",
+          "message": "Pityux44 saved data for PvPData_v10/Player_7658053947 (online → kick + write, offline → written in 15s)"
+        },
+        {
+          "at": "2026-10-25T10:32:52.318Z",
+          "kind": "gift",
+          "message": "Gift 1x Exotic HalloweenAkm (Carbine) → CantuRegina7"
+        },
+        {
+          "at": "2026-10-25T10:26:03.963Z",
+          "kind": "error",
+          "message": "Writing the edit for user 7658053947 failed: Roblox 400 on PATCH /cloud/v2/universes/10771094923/data-stores/LiveOps_PlayerEdits/entries/7658053947: Value cannot be null. (Parameter 'value')"
+        },
+        {
+          "at": "2026-10-25T10:25:47.730Z",
+          "kind": "playerdata",
+          "message": "Pityux44 saved data for PvPData_v10/Player_7658053947 (online → kick + write, offline → written in 15s)"
+        },
+        {
+          "at": "2026-10-25T10:25:13.391Z",
+          "kind": "gift",
+          "message": "Gift 1x Exotic BlackAk47 (Carbine) → CantuRegina7"
+        },
+        {
+          "at": "2026-10-25T10:03:34.926Z",
+          "kind": "gift",
+          "message": "Gift 1x Exotic HalloweenAkm (Carbine) → CantuRegina7"
+        },
+        {
+          "at": "2026-10-25T10:02:07.098Z",
+          "kind": "playerdata",
+          "message": "Pityux44 queued an edit for PvPData_v10/Player_7658053947 (based on revision 08DF2AED9E982868.0000000214.08DF327EE19E9AF6.01)"
+        },
+        {
+          "at": "2026-10-25T10:01:47.314Z",
+          "kind": "playerdata",
+          "message": "Pityux44 cancelled the pending edit for user 7658053947"
+        },
+        {
+          "at": "2026-10-25T10:00:18.723Z",
+          "kind": "playerdata",
+          "message": "Pityux44 queued an edit for PvPData_v10/Player_7658053947 (based on revision 08DF2AED9E982868.0000000212.08DF327E9213309B.01)"
+        },
+        {
+          "at": "2026-10-25T09:59:45.977Z",
+          "kind": "settings",
+          "message": "Settings updated"
+        },
+        {
+          "at": "2026-10-25T09:56:39.083Z",
+          "kind": "games",
+          "message": "Connection settings updated"
+        },
+        {
+          "at": "2026-10-25T09:52:11.913Z",
+          "kind": "settings",
+          "message": "Settings updated"
+        },
+        {
+          "at": "2026-10-25T09:51:48.264Z",
+          "kind": "games",
+          "message": "Connection settings updated"
+        },
+        {
+          "at": "2026-10-25T01:38:10.860Z",
+          "kind": "games",
+          "message": "Connection settings updated"
+        },
+        {
+          "at": "2026-10-24T23:05:03.813Z",
+          "kind": "countdown",
+          "message": "Base icon image updated"
+        },
+        {
+          "at": "2026-10-24T22:52:25.490Z",
+          "kind": "servers",
+          "message": "Servers restart requested {\"closeAllVersions\":true}"
+        },
+        {
+          "at": "2026-10-24T22:50:28.821Z",
+          "kind": "servers",
+          "message": "Servers restart requested {\"closeAllVersions\":false}"
+        },
+        {
+          "at": "2026-10-24T22:50:18.825Z",
+          "kind": "games",
+          "message": "Connection settings updated"
+        },
+        {
+          "at": "2026-10-24T22:49:59.997Z",
+          "kind": "servers",
+          "message": "Servers restart requested {\"closeAllVersions\":false}"
+        },
+        {
+          "at": "2026-10-24T22:49:23.560Z",
+          "kind": "servers",
+          "message": "Servers restart requested {\"closeAllVersions\":false}"
+        },
+        {
+          "at": "2026-10-24T21:07:13.966Z",
+          "kind": "games",
+          "message": "Game added: Nemesis Rivals (universe 10771094923)"
+        }
+      ],
+      "id": "b199d8a56686",
+      "name": "[Magyar] Nemesis Rivals",
+      "universeId": "10771094923",
+      "placeId": "135329835132150",
+      "iconUrl": "https://tr.rbxcdn.com/180DAY-0b598d5a91cde44b7fc1aea427fd269e/512/512/Image/Png/noFilter",
+      "apiKey": "6U4gN88q+0Gy7DzURI+hvHG/YBFxmEjllB+zrCqQvISfRnnOZXlKaGJHY2lPaUpTVXpJMU5pSXNJbXRwWkNJNkluTnBaeTB5TURJeExUQTNMVEV6VkRFNE9qVXhPalE1V2lJc0luUjVjQ0k2SWtwWFZDSjkuZXlKaGRXUWlPaUpTYjJKc2IzaEpiblJsY201aGJDSXNJbWx6Y3lJNklrTnNiM1ZrUVhWMGFHVnVkR2xqWVhScGIyNVRaWEoyYVdObElpd2lZbUZ6WlVGd2FVdGxlU0k2SWpaVk5HZE9PRGh4S3pCSGVUZEVlbFZTU1N0b2RraEhMMWxDUm5odFJXcHNiRUlyZW5KRGNWRjJTVk5tVW01dVR5SXNJbTkzYm1WeVNXUWlPaUkzTmpVNE1EVXpPVFEzSWl3aVpYaHdJam94TnpreU9USTFORGsyTENKcFlYUWlPakUzT1RJNU1qRTRPVFlzSW01aVppSTZNVGM1TWpreU1UZzVObjAuWmJQTE1PbFhQMXNITGtWWThIem00ZlNYOG02MmhTSGRwaFVLNGZ4UmM2TUcyNHpfVkZqeDlmWXY5NVpwcHF0aDZjV3hiaFk2M1c0MkprUGxMaWttSGVoVm9DR0c4STJfaHNobFBURDNXT25ETkFMd29hNHB0NHVfMEl4U3Znc2gwOXhZZE5kTGFaUmVfLXc3LW5PTFdpS09VYm5VRWlPa0tsSF9NeTN0SWF1X2loaVB6WTJFbmx3UVNJUmY1Y2JOWFhOaXBhdGdKV3RHUWpqYkU5bm5ZT3V6dm91QWl1SzVXMHNoQWx1a0NlUFBqY21DcV9KMmx0Rk5sV0pxcFR0YW1NM1ZJSmkydlFuRV9MeGlGa2F2SV80ZTR3Wm9qYkJNQVJFQVRTTkdTRkdaQjF3OWhJVVBULV9KN3hfTDgzaVBNTHVFcUFoUFhDZ25HTkJLS3VRZXVB",
+      "ownerId": "c8b68daf87d3",
+      "groupId": "838cc8e1135b"
+    },
+    {
+      "settings": {
+        "playerDataStore": "PlayerData",
+        "playerKeyTemplate": "Player_{userId}",
+        "giftCatalog": {
+          "Pet": [
+            "Apollo",
+            "Shadow Fox",
+            "Golden Koi"
+          ],
+          "Egg": [
+            "Basic Egg",
+            "Rare Egg",
+            "Mythic Egg"
+          ],
+          "Potion": [
+            "Luck Potion",
+            "Speed Potion"
+          ],
+          "Currency": [
+            "Coins",
+            "Gems"
+          ]
+        },
+        "giftTiers": [
+          "Normal",
+          "Golden",
+          "Rainbow"
+        ]
+      },
+      "sales": [],
+      "countdown": {
+        "enabled": false,
+        "targetAt": null,
+        "offsetsMinutes": [
+          1440,
+          720,
+          360,
+          180,
+          60,
+          45,
+          30,
+          15,
+          0
+        ],
+        "restoreAfterMinutes": 60,
+        "uploadIcon": false,
+        "broadcastInGame": true,
+        "title": "UPDATE",
+        "steps": [],
+        "style": {
+          "title": {
+            "enabled": false,
+            "color": "#ffd84a",
+            "stroke": true,
+            "strokeColor": "#000000",
+            "strokeWidth": 6
+          },
+          "label": {
+            "color": "#ffffff",
+            "stroke": true,
+            "strokeColor": "#000000",
+            "strokeWidth": 12
+          }
+        }
+      },
+      "gifts": [],
+      "analytics": {
+        "samples": [
+          {
+            "t": "2026-11-28T14:14:05.715Z",
+            "playing": 0,
+            "visits": 0,
+            "favorites": 0,
+            "likeRatio": null
+          },
+          {
+            "t": "2026-11-28T14:19:06.032Z",
+            "playing": 0,
+            "visits": 0,
+            "favorites": 0,
+            "likeRatio": null
+          },
+          {
+            "t": "2026-11-28T14:24:05.978Z",
+            "playing": 0,
+            "visits": 0,
+            "favorites": 0,
+            "likeRatio": null
+          },
+          {
+            "t": "2026-11-28T14:29:06.162Z",
+            "playing": 0,
+            "visits": 0,
+            "favorites": 0,
+            "likeRatio": null
+          },
+          {
+            "t": "2026-11-28T14:34:06.317Z",
+            "playing": 0,
+            "visits": 0,
+            "favorites": 0,
+            "likeRatio": null
+          },
+          {
+            "t": "2026-11-28T14:39:26.633Z",
+            "playing": 0,
+            "visits": 0,
+            "favorites": 0,
+            "likeRatio": null
+          },
+          {
+            "t": "2026-11-28T14:44:26.784Z",
+            "playing": 0,
+            "visits": 0,
+            "favorites": 0,
+            "likeRatio": null
+          },
+          {
+            "t": "2026-11-28T14:49:26.919Z",
+            "playing": 0,
+            "visits": 0,
+            "favorites": 0,
+            "likeRatio": null
+          },
+          {
+            "t": "2026-11-28T14:54:26.987Z",
+            "playing": 0,
+            "visits": 0,
+            "favorites": 0,
+            "likeRatio": null
+          },
+          {
+            "t": "2026-11-28T14:59:27.110Z",
+            "playing": 0,
+            "visits": 0,
+            "favorites": 0,
+            "likeRatio": null
+          },
+          {
+            "t": "2026-11-28T15:04:27.261Z",
+            "playing": 0,
+            "visits": 0,
+            "favorites": 0,
+            "likeRatio": null
+          },
+          {
+            "t": "2026-11-28T15:09:27.457Z",
+            "playing": 0,
+            "visits": 0,
+            "favorites": 0,
+            "likeRatio": null
+          },
+          {
+            "t": "2026-11-28T15:14:27.595Z",
+            "playing": 0,
+            "visits": 0,
+            "favorites": 0,
+            "likeRatio": null
+          },
+          {
+            "t": "2026-11-28T15:19:27.705Z",
+            "playing": 0,
+            "visits": 0,
+            "favorites": 0,
+            "likeRatio": null
+          },
+          {
+            "t": "2026-11-28T15:24:27.820Z",
+            "playing": 0,
+            "visits": 0,
+            "favorites": 0,
+            "likeRatio": null
+          },
+          {
+            "t": "2026-11-28T15:29:28.164Z",
+            "playing": 0,
+            "visits": 0,
+            "favorites": 0,
+            "likeRatio": null
+          },
+          {
+            "t": "2026-11-28T15:34:28.100Z",
+            "playing": 0,
+            "visits": 0,
+            "favorites": 0,
+            "likeRatio": null
+          },
+          {
+            "t": "2026-11-28T15:39:28.205Z",
+            "playing": 0,
+            "visits": 0,
+            "favorites": 0,
+            "likeRatio": null
+          },
+          {
+            "t": "2026-11-28T15:44:28.300Z",
+            "playing": 0,
+            "visits": 0,
+            "favorites": 0,
+            "likeRatio": null
+          },
+          {
+            "t": "2026-12-06T14:13:37.976Z",
+            "playing": 31,
+            "visits": 48035,
+            "favorites": 1789,
+            "likeRatio": 78
+          },
+          {
+            "t": "2026-12-06T17:04:53.911Z",
+            "playing": 196,
+            "visits": 49108,
+            "favorites": 1825,
+            "likeRatio": 78
+          },
+          {
+            "t": "2026-12-06T17:09:52.123Z",
+            "playing": 227,
+            "visits": 49662,
+            "favorites": 1828,
+            "likeRatio": 78
+          },
+          {
+            "t": "2026-12-06T17:14:51.945Z",
+            "playing": 243,
+            "visits": 49728,
+            "favorites": 1829,
+            "likeRatio": 78
+          },
+          {
+            "t": "2026-12-06T17:19:51.993Z",
+            "playing": 246,
+            "visits": 49810,
+            "favorites": 1830,
+            "likeRatio": 78
+          },
+          {
+            "t": "2026-12-06T17:24:52.121Z",
+            "playing": 253,
+            "visits": 49883,
+            "favorites": 1833,
+            "likeRatio": 78
+          },
+          {
+            "t": "2026-12-06T17:29:52.340Z",
+            "playing": 251,
+            "visits": 49943,
+            "favorites": 1834,
+            "likeRatio": 78
+          },
+          {
+            "t": "2026-12-06T17:34:52.403Z",
+            "playing": 252,
+            "visits": 49994,
+            "favorites": 1834,
+            "likeRatio": 78
+          },
+          {
+            "t": "2026-12-06T17:39:52.526Z",
+            "playing": 248,
+            "visits": 50057,
+            "favorites": 1834,
+            "likeRatio": 78
+          },
+          {
+            "t": "2026-12-06T17:44:52.585Z",
+            "playing": 234,
+            "visits": 50130,
+            "favorites": 1834,
+            "likeRatio": 78
+          },
+          {
+            "t": "2026-12-06T17:49:52.787Z",
+            "playing": 225,
+            "visits": 50189,
+            "favorites": 1837,
+            "likeRatio": 78
+          },
+          {
+            "t": "2026-12-06T17:54:52.837Z",
+            "playing": 196,
+            "visits": 50265,
+            "favorites": 1838,
+            "likeRatio": 78
+          },
+          {
+            "t": "2026-12-06T17:59:52.924Z",
+            "playing": 137,
+            "visits": 50403,
+            "favorites": 1840,
+            "likeRatio": 78
+          },
+          {
+            "t": "2026-12-06T18:04:53.030Z",
+            "playing": 104,
+            "visits": 50486,
+            "favorites": 1841,
+            "likeRatio": 78
+          },
+          {
+            "t": "2026-12-06T18:09:53.171Z",
+            "playing": 81,
+            "visits": 50562,
+            "favorites": 1842,
+            "likeRatio": 78
+          },
+          {
+            "t": "2026-12-06T18:14:53.265Z",
+            "playing": 56,
+            "visits": 50617,
+            "favorites": 1843,
+            "likeRatio": 78
+          },
+          {
+            "t": "2026-12-06T18:19:53.423Z",
+            "playing": 64,
+            "visits": 50662,
+            "favorites": 1844,
+            "likeRatio": 78
+          },
+          {
+            "t": "2026-12-07T17:03:18.629Z",
+            "playing": 28,
+            "visits": 53012,
+            "favorites": 1896,
+            "likeRatio": 79
+          },
+          {
+            "t": "2026-12-07T17:08:16.443Z",
+            "playing": 26,
+            "visits": 53027,
+            "favorites": 1896,
+            "likeRatio": 79
+          }
+        ]
+      },
+      "log": [
+        {
+          "at": "2026-11-28T14:15:28.684Z",
+          "kind": "countdown",
+          "message": "Base icon image updated"
+        },
+        {
+          "at": "2026-11-28T14:13:51.604Z",
+          "kind": "games",
+          "message": "Game added: [TITLE UNAVAILABLE] (universe 10773891397)"
+        }
+      ],
+      "id": "62cc1793f05a",
+      "name": "[🎄] Magyar Steal a Brainrot",
+      "universeId": "10773891397",
+      "placeId": "74800079138713",
+      "iconUrl": "https://tr.rbxcdn.com/180DAY-c1239392b2a225366b5b1cea152a4fb5/512/512/Image/Png/noFilter",
+      "ownerId": "c8b68daf87d3",
+      "apiKey": "vhDreDPR3PZjewi"
+    }
+  ],
+  "users": [
+    {
+      "id": "c8b68daf87d3",
+      "username": "Pityux44",
+      "passHash": "s1:86c7284921320d56426e6bde6153d66e:2e9ff8c999e828695c56a9f8023cbd6e2db464f7888541e61b4c05c2ca1e5af9691b337da6fb6606e045ba2f3e44c6ca20774f0f314e471f129ad467123b46f6",
+      "roblox": null,
+      "role": "admin",
+      "createdAt": "2026-10-24T21:31:35.785Z"
+    }
+  ],
+  "secret": "21b7a14dd1d79187cafe56bce7fa41bb10169c884a77b2f96189b840f287fb4e",
+  "groups": [
+    {
+      "id": "838cc8e1135b",
+      "name": "Hustudio",
+      "ownerId": "c8b68daf87d3",
+      "members": [],
+      "invites": [],
+      "createdAt": "2026-10-24T22:21:31.707Z"
+    }
+  ]
+}
